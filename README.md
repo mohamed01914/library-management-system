@@ -30,7 +30,7 @@ python library_cli.py     # console version
 
 ## Team
 
-Built by a team of eight students. The comments in the code mark who owns each part:
+Built by a team of eight students:
 
 - Moaz — JSON storage and persistence, GUI setup, window styling, app entry point
 - Amgad — data entry and updates, UI layout and widgets, event handlers
@@ -39,3 +39,6 @@ Built by a team of eight students. The comments in the code mark who owns each p
 - Foad — input validation and error handling
 - Abdulrahman — CLI menu
 - Mohamed Wahba — main controller and entry point
+- Ahmed Amir — team member
+
+The comments in the code mark the section each of the first seven worked on.
